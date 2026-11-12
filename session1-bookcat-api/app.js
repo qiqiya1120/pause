@@ -23,8 +23,8 @@ const pool = await sql.connect({
 server: 'localhost',
 port: 1433,
 database: 'NPBookstore',
-user: 'qiqi',
-password: '1120',
+user: 'user-name',
+password: 'password',
 options: { trustServerCertificate: true },
 });
 const result = await pool.request()
