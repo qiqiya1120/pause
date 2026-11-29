@@ -1,6 +1,8 @@
 const express = require('express');
+const sql = require('mssql');
 const app = express();
-const sql = require('mssql'); // new line
+app.use(express.json());
+
 const dbConfig = {
 server: 'localhost',
 port: 1433,
@@ -9,7 +11,6 @@ user: 'qiqi',
 password: '1120',
 options: { trustServerCertificate: true },
 }
-app.use(express.json());
 
 app.get('/', (req, res) => {
 res.send('Welcome to the Book Category API');
