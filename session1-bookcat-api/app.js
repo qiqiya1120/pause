@@ -29,6 +29,7 @@ title: 'Book Category API',
 description: 'A simple API for managing book categories'
 });
 });
+<<<<<<< HEAD
 
 app.get('/authors', async (req, res) => {
   let connection;
@@ -42,6 +43,17 @@ app.get('/authors', async (req, res) => {
   } finally {
     if (connection) await connection.close();
   }
+=======
+app.get('/db-test', async (req, res) => {
+try {
+const pool = await sql.connect({
+server: 'localhost',
+port: 1433,
+database: 'NPBookstore',
+user: 'user-name',
+password: 'password',
+options: { trustServerCertificate: true },
+>>>>>>> 493efdcc4ee467183b3755de82aa7a84aac0291d
 });
 
 app.get('/authors/:id', async (req, res) => {
